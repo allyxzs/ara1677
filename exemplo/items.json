@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "Li-ion 18650",
+      "value": 3.7,
+      "secondary": 3.4
+    },
+    {
+      "name": "LiFePO4 cell",
+      "value": 3.2,
+      "secondary": 100
+    },
+    {
+      "name": "NiMH AA",
+      "value": 1.2,
+      "secondary": 2.5
+    },
+    {
+      "name": "Lead-acid 12V",
+      "value": 12,
+      "secondary": 70
+    },
+    {
+      "name": "Alkaline AA",
+      "value": 1.5,
+      "secondary": 2.8
+    },
+    {
+      "name": "Sodium-ion cell",
+      "value": 3.1,
+      "secondary": 75
+    }
+  ]
+}
